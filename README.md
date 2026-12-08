@@ -16,6 +16,7 @@ De balk onderin toont de voortgang.
 - voor automatisch afspelen, intitialiseer met: 
   - autoSlide: 5000
   - loop: true
+- voor pdf: zie instructie https://revealjs.com/pdf-export/
 
 ### Inspiratie
 Laat je inspireren door: [3D tiles workshop (2026)](https://geonovum.github.io/ogc-api-workshops/3DTiles/2026) met bron: [index.html](https://github.com/Geonovum/ogc-api-workshops/blob/main/3DTiles/2026/index.html).
