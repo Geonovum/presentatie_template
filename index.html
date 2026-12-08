@@ -4,7 +4,8 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-
+    <link rel='shortcut icon' type='image/x-icon' href='https://docs.geostandaarden.nl/media/Geonovum.ico' />
+        
     <!-- VUL IN en kopieer section voor nieuwe slides -->
     <title>-titel-van-de-presentatie-</title>
 
@@ -41,8 +42,10 @@
                 </div>
             </section>
 
-            <!-- Alle slide voorbeelden. Tips:
-              - geef elke slide een uniek id
+            <!-- Slide voorbeelden om te dupliceren. 
+                 Tips: 
+                 - id's moeten uniek zijn
+                 - bij interne verwijzing (href) moet id voorkomen
             -->
 
             <!-- Keuze slide, href verwijst naar andere slide: start keuze -->
@@ -86,14 +89,16 @@
                         <h5>-kop-kolom-1-</h5>
                         <ul>
                             <li>-lijstje-element-1-</li>
-                            <li>-lijstje-element-2-etc-</li>
+                            <li>-lijstje-element-2-</li>
+                            <li>-lijstje-element-3-etc-</li>
                         </ul>
                     </div>
                     <div class="col">
                         <h5>-kop-kolom-2-</h5>
                         <ul>
                             <li>-lijstje-element-1-</li>
-                            <li>-lijstje-element-2-etc-</li>
+                            <li>-lijstje-element-2-</li>
+                            <li>-lijstje-element-3-etc-</li>
                         </ul>
                     </div>
                 </div>
@@ -104,39 +109,48 @@
                 <h3>-kop-</h3>
                 <p class="left m-0">-paragraaf-1-</p>
 
-                <p class="left m-0">-paragraaf-2-</p>
-
-                <p class="left m-0">-paragraaf-3-</p>
+                <p class="left m-0">-paragraaf-2-met-noot-<sup>*</sup></p>
 
                 <p class="left mr-3 small-text">-kleine-tekst-marge-rechts-3-</p>
                 
-                <p class="alert notice"><b>Let op: </b>-alert-notice-tekst-met-let-op-</p>
+                <p class="alert notice"><b>Let op/Tip: </b>-alert-notice-tekst-met-let-op-tip-</p>
 
-                <p class="alert notice"><b>Tip: </b>-alert-notice-tekst-met-tip-</p>
-
-                <p class="gn-note"><b>Hint: </b>-note-tekst-met-hint-</p>
-
-                <!-- syntax highlighting -->
+                <!-- syntax highlighting sql/bash -->
                 <pre><code class="language-sql">SELECT * FROM TABLE;</code></pre>
+
+                <pre><code class="language-bash">-cmd-tekst-</code></pre>
+
+                <p class="gn-note"><b>Hint: </b>-note-tekst-met-hint-voor-cmd-</p>
+
+                <p class="left m-0">-paragraaf-3-</p>
 
                 <p class="gn-footnote"><sup>*</sup> -voetnoot-</p>
             </section>
 
-            <!-- QGIS 3D Tiles -->
+            <!-- 2 kolommen en boomstructuur via plaintext -->
             <section>
                 <h3>-kop-</h3>
+                <pre><code class="language-plaintext">-boomstructuur-
+├── -eerste-
+├── -tweede-
+├── -derde-
+└── -vierde-</code></pre>
+
                 <div class="two-columns">
                     <div>
                         <ol>
-                            <li>-tekst-1-</li>
-                            <li>-tekst-2-</li>
-                            <li>-tekst-3-</li>
+                            <li>-langere-tekst-1-</li>
+                            <li>-langere-tekst-2-</li>
+                            <li>-langere-tekst-3-</li>
+                            <li>-langere-tekst-4-</li>
+                            <li>-langere-tekst-5-</li>
+                            <li>-langere-tekst-6-</li>
                         </ol>
                     </div>
                 </div>
             </section>
 
-            <!-- Keuze 2 met achtergrondkleur -->
+            <!-- Keuze 2 startslide met achtergrondkleur -->
             <section class="center gn-divider" id="keuze-2-0" data-background-color="#207AB3" data-state="gn-state-divider">
                 <h3>-kop-</h3>
                 <div class="left">
@@ -149,11 +163,22 @@
                     <p>-paragraaf-</p>
                 </div>
             </section>
+
+            <!-- Laatste slide -->
+            <section id="laatste">
+                <h3>-laatste-kop-</h3>
+                <p>-paragraaf-</p>
+                <ul>
+                    <li>-tekst-1-</li>
+                    <li>-tekst-2-</li>
+                    <li>-tekst-3-</li>
+                </ul>
+            </section>
         </div>
         <div class="gn-footer" aria-hidden="true">
             <img src="https://docs.geostandaarden.nl/media/Geonovum.svg" alt="Geonovum">
             <span class="gn-footer__sep"></span>
-            <span>3D Tiles Workshop &middot; 12 november 2026</span>
+            <span>-titel- &middot; -datum-</span>
             <span class="gn-footer__url">geonovum.nl</span>
         </div>
     </div>
